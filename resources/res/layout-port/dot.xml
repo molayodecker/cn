@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content">
+    <en.openvem.standardv2.widget.PercentTextView
+        android:textSize="@dimen/p4"
+        android:gravity="center"
+        android:id="@+id/tv_dot"
+        android:background="@drawable/dot_normal"
+        android:layout_width="@dimen/d15"
+        android:layout_height="@dimen/d15"
+        android:layout_marginLeft="@dimen/d2"
+        android:layout_marginRight="@dimen/d2"/>
+</RelativeLayout>

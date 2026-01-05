@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:background="@color/white"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <include
+        android:id="@+id/include_top"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        app:layout_constraintHeight_percent="0.0469"
+        app:layout_constraintTop_toTopOf="parent"
+        layout="@layout/top_seting"/>
+    <TextView
+        android:background="@color/line_color"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/d1"
+        app:layout_constraintTop_toBottomOf="@+id/include_top"/>
+    <en.openvem.standardv2.widget.BaseViewPager
+        android:id="@+id/viewpager"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        app:layout_constraintHeight_percent="0.7656"
+        app:layout_constraintTop_toBottomOf="@+id/include_top"
+        app:layout_constraintWidth_percent="0.97"/>
+    <LinearLayout
+        android:gravity="center"
+        android:orientation="horizontal"
+        android:id="@+id/ll_dot"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintHeight_percent="0.0188"
+        app:layout_constraintTop_toBottomOf="@+id/viewpager"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

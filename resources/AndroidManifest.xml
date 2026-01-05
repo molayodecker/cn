@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    android:versionCode="1"
+    android:versionName="3.1.90"
+    android:compileSdkVersion="29"
+    android:compileSdkVersionCodename="10"
+    package="en.openvem.standardv3"
+    platformBuildVersionCode="29"
+    platformBuildVersionName="10">
+    <uses-sdk
+        android:minSdkVersion="19"
+        android:targetSdkVersion="29"/>
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <uses-permission android:name="android.permission.RECORD_AUDIO"/>
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
+    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE"/>
+    <uses-permission android:name="android.permission.CHANGE_NETWORK_STATE"/>
+    <uses-permission android:name="android.permission.READ_PHONE_STATE"/>
+    <uses-permission android:name="android.permission.READ_CONTACTS"/>
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"/>
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE"/>
+    <uses-permission android:name="android.permission.WRITE_SETTINGS"/>
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION"/>
+    <uses-permission android:name="android.permission.CAMERA"/>
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE"/>
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"/>
+    <uses-permission android:name="android.permission.MOUNT_UNMOUNT_FILESYSTEMS"/>
+    <uses-permission android:name="android.permission.WAKE_LOCK"/>
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED"/>
+    <uses-permission android:name="android.permission.INJECT_EVENTS"/>
+    <uses-permission android:name="android.permission.FORCE_STOP_PACKAGES"/>
+    <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW"/>
+    <application
+        android:theme="@style/AppTheme"
+        android:label="@string/app_name"
+        android:icon="@mipmap/title"
+        android:name="en.openvem.standardv2.module.main.MyApplication"
+        android:debuggable="true"
+        android:allowBackup="true"
+        android:hardwareAccelerated="true"
+        android:supportsRtl="true"
+        android:usesCleartextTraffic="true"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+        android:requestLegacyExternalStorage="true">
+        <activity
+            android:name="en.openvem.standardv2.module.main.BootActivity"
+            android:launchMode="singleTop"
+            android:screenOrientation="portrait"
+            android:configChanges="screenSize|orientation|keyboardHidden"
+            android:windowSoftInputMode="adjustPan">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.HOME"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.MONKEY"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity>
+        <activity
+            android:name="en.openvem.standardv2.module.main.activity_home_small.HomeSmallActivity"
+            android:launchMode="singleTop"
+            android:screenOrientation="portrait"
+            android:configChanges="screenSize|orientation|keyboardHidden"/>
+        <activity
+            android:name="en.openvem.standardv2.module.main.activity_set.ItemSetActivity"
+            android:launchMode="singleTop"/>
+        <activity
+            android:name="en.openvem.standardv2.module.main.activity_set.ItemOrderPosActivity"
+            android:launchMode="singleTop"/>
+        <activity
+            android:name="en.openvem.standardv2.module.main.activity_set.ItemReplenishmentActivity"
+            android:launchMode="singleTop"/>
+        <activity
+            android:name="en.openvem.standardv2.module.main.activity_set.ItemSetShippingWayActivity"
+            android:launchMode="singleTop"/>
+        <activity
+            android:name="en.openvem.standardv2.module.main.activity_set.ItemSetInterTestActivity"
+            android:launchMode="singleTop"/>
+        <activity
+            android:name="en.openvem.standardv2.module.main.activity_set.ItemSetCleanActivity"
+            android:launchMode="singleTop"/>
+        <activity
+            android:name="en.openvem.standardv2.module.main.activity_set.ItemSetScreenActivity"
+            android:launchMode="singleTop"/>
+        <activity
+            android:name="en.openvem.standardv2.module.main.activity_set.ItemSetCoinsActivity"
+            android:launchMode="singleTop"/>
+        <activity
+            android:name="en.openvem.standardv2.module.main.activity_set.ItemSetPapermoneyActivity"
+            android:launchMode="singleTop"/>
+        <activity
+            android:name="en.openvem.standardv2.module.main.activity_set.ItemCoinsBalanceActivity"
+            android:launchMode="singleTop"/>
+        <activity
+            android:name="en.openvem.standardv2.module.main.activity_set.ItemSetLanguageActivity"
+            android:launchMode="singleTop"/>
+        <activity
+            android:name="en.openvem.standardv2.module.main.activity_set.ItemSetShoppingCartMaxNumActivity"
+            android:launchMode="singleTop"/>
+        <activity
+            android:name="en.openvem.standardv2.module.main.activity_set.ItemSetProductArrangementActivity"
+            android:launchMode="singleTop"/>
+        <activity
+            android:name="en.openvem.standardv2.module.main.activity_set.ItemSetPayActivity"
+            android:launchMode="singleTop"/>
+        <activity android:name="en.openvem.standardv2.module.main.activity_set.ItemSetCardSetActivity"/>
+        <activity android:name="en.openvem.standardv2.module.main.activity_set.ItemSetAgeComActivity"/>
+        <activity android:name="en.openvem.standardv2.module.main.activity_set.ItemSetLanguageShowActivity"/>
+        <activity android:name="en.openvem.standardv2.module.main.activity_set.ItemSetDriverSerialActivity"/>
+        <activity android:name="en.openvem.standardv2.module.main.activity_set.ItemMachineTestActivity"/>
+        <activity android:name="en.openvem.standardv2.module.main.activity_set.MachineTestActivity"/>
+        <activity android:name="en.openvem.standardv2.module.main.activity_set.ItemAppUpdateActivity"/>
+        <activity android:name="en.openvem.standardv2.module.main.activity_set.ItemDataStatisticsActivity"/>
+        <activity
+            android:name="en.openvem.standardv2.module.main.activity_set.SetingActivity"
+            android:launchMode="singleTop"/>
+        <activity android:name="en.openvem.standardv2.module.main.activity_production.ProductionWizardStepOneActivity"/>
+        <activity android:name="en.openvem.standardv2.module.main.activity_production.ProductionWizardStopTwoActivity"/>
+        <activity android:name="en.openvem.standardv2.module.main.activity_production.ProductionWizardStopThreeActivity"/>
+        <activity android:name="en.openvem.standardv2.module.main.activity_initialization.DeviceInitializationActivity"/>
+        <activity android:name="en.openvem.standardv2.module.main.activity_initialization.DeviceInitializationTwoActivity"/>
+        <activity android:name="en.openvem.standardv2.module.main.activity_initialization.DeviceInitializationThreeActivity"/>
+        <activity android:name="en.openvem.standardv2.module.main.activity_initialization.DeviceInitializationFourActivity"/>
+        <activity android:name="en.openvem.standardv2.module.main.activity_set.ItemAdActivity"/>
+        <activity
+            android:name="en.openvem.standardv2.module.main.activity_home_big.HomeBigActivity"
+            android:launchMode="singleTop"/>
+        <activity
+            android:name="en.openvem.standardv2.module.main.adtivity_home_standby.StandbyActivity"
+            android:launchMode="singleTop"/>
+        <activity
+            android:name="en.openvem.standardv2.module.waimaov3_smoke.SmokeStandbyActivity"
+            android:launchMode="singleTop"/>
+        <activity android:name="en.openvem.standardv2.module.main.activity_home_gift.GiftActivity"/>
+        <service android:name="org.eclipse.paho.android.service.MqttService"/>
+        <service android:name="en.openvem.standardv2.service.MQTTService"/>
+        <service android:name="en.openvem.standardv2.service.LogcatService"/>
+        <activity
+            android:name="en.openvem.standardv2.module.main.activity_pickup.PickUpStandbyActivity"
+            android:launchMode="singleTop"/>
+        <activity
+            android:name="en.openvem.standardv2.module.main.activity_pickup.PickUpGoodsActivity"
+            android:launchMode="singleTop"/>
+        <activity
+            android:name="en.openvem.standardv2.module.waimao.WaimaoMainActivity"
+            android:screenOrientation="portrait"
+            android:configChanges="screenSize|orientation|keyboardHidden"
+            android:windowSoftInputMode="adjustPan|stateAlwaysHidden"/>
+        <activity
+            android:name="en.openvem.standardv2.module.waimaov3.WaimaoV3Activity"
+            android:screenOrientation="portrait"
+            android:configChanges="screenSize|orientation|keyboardHidden"
+            android:windowSoftInputMode="adjustPan|stateAlwaysHidden"/>
+        <activity
+            android:name="en.openvem.standardv2.module.waimaov3_smoke.SmokeWaimaoV3Activity"
+            android:screenOrientation="portrait"
+            android:configChanges="screenSize|orientation|keyboardHidden"
+            android:windowSoftInputMode="adjustPan|stateAlwaysHidden"/>
+    </application>
+</manifest>

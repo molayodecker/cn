@@ -1,0 +1,17 @@
+package com.facebook.imagepipeline.datasource;
+
+import com.facebook.datasource.DataSource;
+import com.facebook.imagepipeline.listener.RequestListener;
+import com.facebook.imagepipeline.producers.Producer;
+import com.facebook.imagepipeline.producers.SettableProducerContext;
+
+/* loaded from: classes2.dex */
+public class ProducerToDataSourceAdapter<T> extends AbstractProducerToDataSourceAdapter<T> {
+    public static <T> DataSource<T> create(Producer<T> producer, SettableProducerContext settableProducerContext, RequestListener listener) {
+        return new ProducerToDataSourceAdapter(producer, settableProducerContext, listener);
+    }
+
+    private ProducerToDataSourceAdapter(Producer<T> producer, SettableProducerContext settableProducerContext, RequestListener listener) {
+        super(producer, settableProducerContext, listener);
+    }
+}

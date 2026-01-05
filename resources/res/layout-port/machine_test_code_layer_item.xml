@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<en.openvem.standardv2.widget.PercentTextView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:textSize="@dimen/p8"
+    android:textColor="#666666"
+    android:gravity="center"
+    android:id="@+id/machine_test_code_layer_item"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:layout_margin="@dimen/d13"/>

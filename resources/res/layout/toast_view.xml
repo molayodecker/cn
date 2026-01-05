@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:gravity="center"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <com.fantasy.doubledatepicker.PercentTextView
+        android:textSize="@dimen/p7"
+        android:textColor="@color/white"
+        android:gravity="center"
+        android:id="@+id/toast_message"
+        android:background="@drawable/toast_full_red"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:paddingStart="@dimen/d20"
+        android:paddingEnd="@dimen/d20"/>
+</RelativeLayout>

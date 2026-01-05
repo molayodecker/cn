@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:background="@color/white"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <TextView
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="50"/>
+    <com.fantasy.doubledatepicker.PercentTextView
+        android:textSize="@dimen/p7"
+        android:textColor="@color/textColor"
+        android:gravity="center"
+        android:id="@+id/shopping_cart_total_show"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="200"/>
+    <TextView
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="10"/>
+    <com.fantasy.doubledatepicker.PercentTextView
+        android:textSize="@dimen/p11"
+        android:textColor="@color/white"
+        android:gravity="center"
+        android:id="@+id/shoping_cart_goto_account"
+        android:background="@drawable/waimao_press_gray_blue"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:text="@string/goto_account"
+        android:layout_weight="100"/>
+</LinearLayout>

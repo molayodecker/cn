@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <ImageView
+        android:id="@+id/wxpay_cash_image"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:src="@mipmap/wx_cash"
+        android:layout_weight="81"/>
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="0dp"
+        android:layout_weight="15"/>
+    <en.openvem.standardv2.widget.PercentTextView
+        android:textSize="@dimen/p12"
+        android:textColor="#333333"
+        android:id="@+id/wxpay_cash"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/wx_scan_cash"/>
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="0dp"
+        android:layout_weight="36"/>
+</LinearLayout>

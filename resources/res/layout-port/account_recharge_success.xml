@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="0dp"
+        android:layout_weight="28"/>
+    <ImageView
+        android:id="@+id/decor_doing_image"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:src="@mipmap/small_pay_success"
+        android:layout_weight="64"/>
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="0dp"
+        android:layout_weight="10"/>
+    <com.fantasy.doubledatepicker.PercentTextView
+        android:textSize="@dimen/p10"
+        android:textColor="@color/textColor"
+        android:gravity="center_horizontal"
+        android:id="@+id/decor_doing_text"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:text="@string/recharge_success"
+        android:layout_weight="131"/>
+</LinearLayout>

@@ -1,0 +1,50 @@
+package en.openvem.standardv2.module.mysqlite.goodsdata;
+
+/* loaded from: classes3.dex */
+public class GoodsData {
+    public static final String BOX_ID = "box_id";
+    public static final String CATEGORYID = "category_id";
+    public static final String CODE = "code";
+    public static final String DISPLAY_CODE = "display_code";
+    public static final String EXT1 = "EXT1";
+    public static final String EXT2 = "EXT2";
+    public static final String EXT3 = "EXT3";
+    public static final String EXT4 = "EXT4";
+    public static final String EXT5 = "EXT5";
+    public static final String EXT6 = "EXT6";
+    public static final String EXT7 = "EXT7";
+    public static final String FLOOR_TYPE = "floor_type";
+    public static final String GOODSID = "goods_id";
+    public static final String GOODSNAME = "goods_name";
+    public static final String GOODSUNITNAME = "goods_unit_name";
+    public static final String ID = "id";
+    public static final String IMAGENAME = "image_name";
+    public static final String IMAGEURL = "image_url";
+    public static final String IMAGE_URL_2 = "image_url_2";
+    public static final String IS_DROP_CHECK = "is_drop_check";
+    public static final String IS_LIFT_PLATFORM = "is_lift_platform";
+    public static final String IS_SECKILL = "is_seckill";
+    public static final String LIMIT_AGE = "limit_age";
+    public static final String MARKETPRICE = "market_price";
+    public static final String ORIGINAL_PRICE = "original_price";
+    public static final String SECKILL_PRICE = "seckill_price";
+    public static final String SHELLPRICE = "sell_price";
+    public static final String STATUS = "status";
+    public static final String STOCK = "stock";
+    public static final String VOLUME = "volume";
+    public static final String Xn = "xn";
+    public static final String Yn = "yn";
+    public int category_id;
+    public String code;
+    public int goods_id;
+    public String goods_name;
+    public String goods_unit_name;
+    public int id;
+    public String image_name;
+    public String image_url;
+    public String market_price;
+    public String sell_price;
+    public int status;
+    public int stock;
+    public int volume;
+}

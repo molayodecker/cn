@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt"
+    android:height="88dp"
+    android:width="152dp"
+    android:viewportWidth="152"
+    android:viewportHeight="88">
+    <path
+        android:fillColor="@drawable/_smoke_bg_waimaov3_keycode_u__0_res_0x7f0800a2"
+        android:pathData="M8,0L144,0A8,8 0,0 1,152 8L152,80A8,8 0,0 1,144 88L8,88A8,8 0,0 1,0 80L0,8A8,8 0,0 1,8 0z"/>
+</vector>
